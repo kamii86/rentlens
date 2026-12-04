@@ -26,6 +26,11 @@ build-backend = "hatchling.build"
 packages = ["src/rentlens"]
 
 [dependency-groups]
+agent = [
+    "httpx>=0.28.1",
+    "pydantic-ai-slim[openai]>=2.68.0,<3",
+    "python-dotenv>=1.2.2",
+]
 dev = [
     "httpx>=0.28.1",
     "pre-commit>=4.6.2",
